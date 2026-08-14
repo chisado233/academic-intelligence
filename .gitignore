@@ -6,6 +6,7 @@ __pycache__/
 .ruff_cache/
 .coverage
 coverage.xml
+coverage_final.xml
 htmlcov/
 
 # Build and generated documentation output
